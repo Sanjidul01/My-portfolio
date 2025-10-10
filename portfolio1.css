@@ -1,0 +1,142 @@
+body{
+	background-color: #1f1f1f;
+	font-size: 20px;
+	color: white;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+}
+#header{
+	display: flex;
+	gap: 200px;
+	align-items: end;
+	justify-content: end;
+    margin-bottom: 20px;
+}
+#header nav ul{
+	display: flex;
+	gap: 10px;
+	list-style: none;
+	align-items: center;
+	justify-content: center;
+	margin: auto;
+}
+#header nav ul li a{
+	text-decoration: none;
+	color:white;
+	font-size: 18px;
+	font-weight: bold;
+	font-family: Inter,sans-serif;
+}
+#header button{
+	width: 150px;
+	height: 25px;
+	font-weight: bold;
+	background-color: none;
+	color: #171719;
+}
+#section1{
+	display: flex;
+	flex-wrap: wrap;
+	border-radius: 15px;
+	gap: 40px;
+	background-color: #0F1027;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	margin-bottom: 20px;
+}
+#div1{
+	width: 60%;
+	align-items: center;
+	text-align: justify;
+	padding: 50px;
+}
+p{
+	font-size: 18px;
+	font-family: open sans,sans-serif;
+}
+h1{
+	font-size: 40px;
+	color: #2AFF63;
+	font-family: inter,sans-serif;
+}
+h2{
+	font-size: 30px;
+	font-family: inter,sans-serif;
+}
+
+h3{
+	font-size: 20px;
+	font-family: inter,sans-serif;
+}
+#div1 button{
+	width: 250px;
+	height: 60px;
+	background-color: #0F1027;
+	color: #2AFF63;
+	font-size: 30px;
+	border: 2px solid #2AFF63;
+	border-radius: 20px;
+}
+
+
+#div1 button:hover{
+	border:2px solid #B8FFCB;
+		color:#B8FFCB;
+}
+
+#section1 img{
+	width: 200px;
+	height:250px ;
+}
+#section2{
+	background-color: #1f1f1f;
+	border: 2px solid #2AFF63;
+	border-radius: 20px;
+	padding: 40px;
+}
+#section3{
+	display: flex;
+	gap: 50px;
+}
+#section3 img{
+	width: 200px;
+	height: 250px;
+}
+#div2{
+	width: 900px;
+	height: 300px;
+}
+#div2 button{
+	width: 250px;
+	height: 60px;
+	background-color: #171719;
+	color: #2AFF63;
+	font-size: 30px;
+	border: 2px solid #2AFF63;
+	border-radius: 20px;
+}
+
+
+#div2 button:hover{
+	border:2px solid #B8FFCB;
+		color:#B8FFCB;
+}
+
+#div3 section{
+	width: 60$;
+	background-color: #171719;
+	padding: 10px;
+	border-radius: 20px;
+	
+
+}
+#div3{
+	display: grid;
+	gap: 20px;
+	grid-template-columns: 1fr 1fr 1fr;
+}
+#div3 section h1{
+	color:white;
+}
